@@ -1,0 +1,35 @@
+# ---- Environment ----
+.env
+
+# ---- Virtual Environment ----
+prakriti/
+venv/
+env/
+.venv/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Logs / Caches ----
+*.log
+*.tmp
+*.cache
+.DS_Store
+
+
+# ---- Others ----
+# Add folders or generated outputs here
+results/
+outputs/
+
+
+new.py
